@@ -73,7 +73,13 @@ modules:
         # part of niri's weak dependencies
         # - xdg-desktop-portal-gtk
         # - xdg-desktop-portal-gnome
-        # - gnome-keyring
+        # - gnome-keyring # replaced by oo7-daemon in Fedora 45
+
+        # Secrets: oo7-daemon (Fedora 45) replaces gnome-keyring.
+        # gcr3 provides the system prompter (org.gnome.keyring.SystemPrompter)
+        # that pinentry-gnome3 needs for rbw; without it, it falls back to curses
+        # and fails outside a terminal.
+        - gcr3
 
         # Term and tools
         - kitty
@@ -197,6 +203,10 @@ modules:
         - swaync.service
         - swww.service
         - ibus.service
+      masked:
+        # rbw-agent is the SSH agent; gcr's socket would override SSH_AUTH_SOCK
+        # in the systemd user environment (ExecStartPost=set-environment).
+        - gcr-ssh-agent.socket
     system:
       enabled:
         - battery-charge-limit.service
