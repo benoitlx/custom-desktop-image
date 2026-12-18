@@ -1,0 +1,12 @@
+{
+  "image": "ghcr.io/benoitlx/niri-nvidia:latest",
+  "name": "niri-nvidia",
+  "digest": "sha256:8f642378501b7daf624e65b79a7ed9ab5b95b381c5f2fe34d4654c6f6a035e08",
+  "version": "45.20261216.0",
+  "created": "2026-12-16T23:16:15.285761484+00:00",
+  "inspected_at": "2026-12-16T23:26:50+0000",
+  "release": "F45",
+  "packages": 1702,
+  "size": 7066672228,
+  "pending_fixes": 17
+}
