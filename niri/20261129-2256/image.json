@@ -1,0 +1,12 @@
+{
+  "image": "ghcr.io/benoitlx/niri:latest",
+  "name": "niri",
+  "digest": "sha256:50034168395abef5bedf82619c2a0f063209f9329bfd84fe85ff05a998bb2c9b",
+  "version": "45.20261129.0",
+  "created": "2026-11-29T22:56:23.357952944+00:00",
+  "inspected_at": "2026-11-29T23:07:00+0000",
+  "release": "F45",
+  "packages": 1675,
+  "size": 5886948705,
+  "pending_fixes": null
+}
